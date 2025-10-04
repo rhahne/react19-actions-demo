@@ -19,7 +19,7 @@ Minimal demos to showcase **Before vs After** for the Actions API and the **useO
 ```bash
 npm install
 # In one terminal, start the API mock server:
-npx json-server --watch src/api/db.json --port 3000
+npm run dev:api
 # In another terminal, start the Vite dev server:
 npm run dev
 ```

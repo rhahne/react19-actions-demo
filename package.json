@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "dev:api": "json-server --watch src/api/db.json --port 3000"
   },
   "dependencies": {
     "react": "^19.0.0",
